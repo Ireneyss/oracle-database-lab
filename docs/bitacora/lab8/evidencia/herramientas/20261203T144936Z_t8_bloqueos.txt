@@ -1,0 +1,17 @@
+== EVIDENCIA alumno=E066 hora=2026-12-03T14:49:36Z origen=t8/bloqueos
+== EVIDENCIA contenedor=8b68d5c7389b dbid=1509902213 arranque=2026-12-03T14:27:34 scn=7465076
+
+== Árbol de bloqueos (raíz = bloqueador; debajo, quien le espera)
+
+ARBOL                  USUARIO  MODULO     ACCION          STATUS    SEG_ESTADO EVENTO                         OBJETO
+---------------------- -------- ---------- --------------- --------- ---------- ------------------------------ ------------
+62,42164               U8       L8-C01     pantalla-ana    INACTIVE         584 SQL*Net message from client
+  55,4249              U8       L8-C01     transferencia-2 ACTIVE           580 enq: TX - row lock contention  CUENTA
+  199,58825            U8       L8-C01     transferencia-1 ACTIVE           581 enq: TX - row lock contention  CUENTA
+  221,59755            U8       L8-C01     transferencia-3 ACTIVE           579 enq: TX - row lock contention  CUENTA
+
+== Bloqueadores raíz y la orden para terminarlos (compruébalo antes: su transacción se DESHARÁ)
+
+ORDEN                                                      LE_ESPERAN
+---------------------------------------------------------- ----------
+ALTER SYSTEM KILL SESSION '62,42164' IMMEDIATE;                     3

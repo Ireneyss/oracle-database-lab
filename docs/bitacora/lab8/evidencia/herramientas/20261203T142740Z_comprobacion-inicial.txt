@@ -1,0 +1,52 @@
+== EVIDENCIA alumno=E066 hora=2026-12-03T14:27:40Z origen=comprobacion-inicial
+== EVIDENCIA contenedor=8b68d5c7389b dbid=1509902213 arranque=2026-12-03T14:27:34 scn=7458879
+== 1 · Git ==
+749f627 Merge pull request #13 from Ireneyss/perf/12-optimizacion
+lab3-final
+lab4-final
+lab5-final
+lab6-final
+lab7-final
+?? docs/bitacora/lab4/evidencia/spool/20261118T174955Z_05-instancia-y-base.spool.log
+?? docs/bitacora/lab8/
+Sin archivos de agente
+== 2 · Entorno ==
+ESTUDIANTE="E066"
+.env ignorado por Git
+/dev/sdd       1007G   21G  936G   3% /
+oralab-26ai Up 8 seconds (health: starting)
+== 3 · Base de datos ==
+
+STATUS	     VERSION_FULL      ARRANQUE
+------------ ----------------- ----------------
+OPEN	     23.26.3.0.0       2026-12-03 14:27
+
+NAME			   OPEN_MODE
+-------------------------- ----------
+PDB$SEED		   READ ONLY
+FREEPDB1		   READ WRITE
+
+LOG_MODE
+------------
+ARCHIVELOG
+
+   FRA_PCT
+----------
+	32
+
+NAME			   VALUE
+-------------------------- --------------------
+shared_pool_size	   0
+max_idle_blocker_time	   0
+undo_tablespace 	   UNDOTBS1
+undo_retention		   900
+optimizer_index_cost_adj   100
+ddl_lock_timeout	   0
+
+SESIONES_T6
+-----------
+	  0
+
+DISPARADORES_T6
+---------------
+	      0

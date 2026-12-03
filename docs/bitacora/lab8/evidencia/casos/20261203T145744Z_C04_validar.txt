@@ -1,0 +1,8 @@
+== EVIDENCIA alumno=E066 hora=2026-12-03T14:57:44Z origen=t8/C04_validar
+== EVIDENCIA contenedor=8b68d5c7389b dbid=1509902213 arranque=2026-12-03T14:27:34 scn=7466956
+
+==================== C04 · validar · tres ingresos de 100 a la vez, con el procedimiento corregido ====================
+OK    saldo de la cuenta 400 tras tres ingresos de 100 (1300)
+OK    errores en los ingresos (0)
+OK    L8_INGRESAR protege la lectura (FOR UPDATE) o suma en la base (saldo = saldo + x)
+   (los tres ingresos han tardado 3 s: se serializan, unos 3 s; es el precio de la corrección)
