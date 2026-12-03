@@ -127,3 +127,7 @@ En el diagnóstico había 0 sesiones esperando un TX y ORA_ROWSCN = 7466856 (14:
 ## Parte E · Reflexión
 1. De los once casos ★, ¿cuál se parece más a algo que hayas visto en una aplicación real o en tus prácticas? ¿Qué harías distinto ahora?
 2. Un caso sin ★ (C07, C08, C10 o C11) que hayas hecho y qué aprendiste de él (opcional, cuenta para la certificación).
+
+**Respuesta 1.** El que más se parece a algo que he visto es C01. En mis prácticas de verano en Essenzia, con Navision 2016 sobre SQL Server, a veces los usuarios se quedaban «colgados» sin ningún error: alguien tenía un documento o un proceso a medias y los demás, que necesitaban esos mismos registros, esperaban. En ese momento no sabía mirar quién bloqueaba a quién, y lo normal era esperar o pedir a la gente que cerrara lo que tenía abierto. Ahora haría lo que he hecho en C01: primero localizar al bloqueador (en SQL Server, la columna blocking_session_id de sys.dm_exec_requests, que es el equivalente de BLOCKING_SESSION en Oracle), comprobar si está realmente parado y desde cuándo, y solo entonces cortar esa sesión, avisando de que su trabajo se deshace, sin reiniciar el servicio para todos. Y después ir a la causa: que las transacciones no se queden abiertas mientras el usuario piensa. En Oracle 26ai, además, MAX_IDLE_BLOCKER_TIME lo resolvería solo.
+
+**Respuesta 2.** No he hecho ninguno de los casos sin ★ (C07, C08, C10 ni C11), así que no tengo nada propio que contar. Los dejo para preparar el examen.

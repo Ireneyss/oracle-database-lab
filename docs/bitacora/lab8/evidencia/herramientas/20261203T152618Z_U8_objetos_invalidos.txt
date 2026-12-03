@@ -1,0 +1,21 @@
+== EVIDENCIA alumno=E066 hora=2026-12-03T15:26:18Z origen=U8_objetos_invalidos
+== EVIDENCIA contenedor=8b68d5c7389b dbid=1509902213 arranque=2026-12-03T15:13:11 scn=8475463
+
+Session altered.
+
+
+OBJECT_TYPE		OBJECT_NAME		       STATUS  ULTIMO_D
+----------------------- ------------------------------ ------- --------
+PROCEDURE		L8_PAGAR		       INVALID 14:36:31
+
+1 row selected.
+
+
+PL/SQL procedure successfully completed.
+
+
+no rows selected
+
+
+no rows selected
+
