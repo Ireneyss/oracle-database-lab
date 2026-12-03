@@ -1,0 +1,5 @@
+== EVIDENCIA alumno=E066 hora=2026-12-03T15:18:30Z origen=t8/INC-806_romper
+== EVIDENCIA contenedor=8b68d5c7389b dbid=1509902213 arranque=2026-12-03T15:13:11 scn=8473380
+== INC-806 · romper · alumno E066 · semilla 66
+Tres ingresos de 100 sobre 1000 en la cuenta 466: saldo 1100 (debe ser 1300)
+Roto: el procedimiento U8.INGRESAR está en producción y la cuenta 466 no cuadra.

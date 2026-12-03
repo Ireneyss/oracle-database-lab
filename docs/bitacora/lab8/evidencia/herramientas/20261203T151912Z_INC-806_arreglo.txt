@@ -1,0 +1,16 @@
+== EVIDENCIA alumno=E066 hora=2026-12-03T15:19:12Z origen=INC-806_arreglo
+== EVIDENCIA contenedor=8b68d5c7389b dbid=1509902213 arranque=2026-12-03T15:13:11 scn=8473438
+
+Session altered.
+
+
+Procedure created.
+
+No errors.
+
+      LINE TEXT
+---------- --------------------------------------------------------------------------------------------------------------
+	 4   SELECT saldo INTO v_saldo FROM u8.cuenta WHERE id_cuenta = p_cuenta FOR UPDATE;
+
+1 row selected.
+

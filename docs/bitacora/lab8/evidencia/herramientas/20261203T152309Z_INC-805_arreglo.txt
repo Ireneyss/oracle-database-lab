@@ -1,0 +1,28 @@
+== EVIDENCIA alumno=E066 hora=2026-12-03T15:23:09Z origen=INC-805_arreglo
+== EVIDENCIA contenedor=8b68d5c7389b dbid=1509902213 arranque=2026-12-03T15:13:11 scn=8474998
+
+Session altered.
+
+
+PL/SQL procedure successfully completed.
+
+
+TABLESPACE_NAME 		       MB AUT	  MAX_MB
+------------------------------ ---------- --- ----------
+UNDO_L8 			      200 YES	    2048
+
+1 row selected.
+
+
+200000 rows updated.
+
+
+ USED_UBLK  USED_UREC	 UNDO_MB
+---------- ---------- ----------
+      5651     211766	    44.1
+
+1 row selected.
+
+
+Rollback complete.
+

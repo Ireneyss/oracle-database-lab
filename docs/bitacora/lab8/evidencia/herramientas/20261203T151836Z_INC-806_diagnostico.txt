@@ -1,0 +1,21 @@
+== EVIDENCIA alumno=E066 hora=2026-12-03T15:18:36Z origen=INC-806_diagnostico
+== EVIDENCIA contenedor=8b68d5c7389b dbid=1509902213 arranque=2026-12-03T15:13:11 scn=8473415
+
+ESPERANDO_TX
+------------
+	   0
+
+      LINE TEXT
+---------- --------------------------------------------------------------------------------------------------------------
+	 1 PROCEDURE	ingresar (p_cuenta NUMBER, p_importe NUMBER) AS
+	 2   v_saldo NUMBER;
+	 3 BEGIN
+	 4   SELECT saldo INTO v_saldo FROM u8.cuenta WHERE id_cuenta = p_cuenta;
+	 5   DBMS_SESSION.SLEEP(1);			 -- validaciones de la aplicacion (antifraude, limites...)
+	 6   UPDATE u8.cuenta SET saldo = v_saldo + p_importe WHERE id_cuenta = p_cuenta;
+	 7   COMMIT;
+	 8 END;
+
+ ID_CUENTA	SALDO ORA_ROWSCN
+---------- ---------- ----------
+       466	 1200	 8473411
